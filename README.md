@@ -1,4 +1,5 @@
 # evripro.github.io
+\nDépôt public (rendu public le 18 déc. 2026) : GitHub Pages le publie depuis la branche `main`, à la racine.
 
 Racine de `https://evripro.github.io/`. Ce dépôt ne sert qu'à :
 
