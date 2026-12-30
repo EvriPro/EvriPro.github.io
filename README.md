@@ -1,11 +1,11 @@
 # evripro.github.io
-\nDépôt public (rendu public le 18 déc. 2026) : GitHub Pages le publie depuis la branche `main`, à la racine.
 
-Racine de `https://evripro.github.io/`. Ce dépôt ne sert qu'à :
+Ancienne adresse de HomeSoon. Depuis le changement d'adresse (décidé le 30 déc. 2026), ce dépôt ne sert qu'à renvoyer vers
+`https://homesoon-app.github.io/` :
 
-- publier `/.well-known/assetlinks.json`, la preuve que l'app Android HomeSoon (`io.github.evripro.homesoon`) et le site vont ensemble. Ce fichier est généré par `python3 tools/android.py --empreinte …` dans le dépôt App-travaux-Maison (voir `android/LISEZMOI.md`), puis copié ici ;
-- renvoyer `https://evripro.github.io/` vers le site vitrine.
+- `/homesoon/…` vers la racine du nouveau site, `/App-travaux-Maison/…` vers `/app/…` (`renvoi.js`, chargé par chaque page ; `404.html` rattrape toutes les autres pages) ;
+- `App-travaux-Maison/sw.js` et `test/sw.js` : copies de l'ancien service worker, pour les téléphones qui l'ont encore. `renvoi.js` le débranche à la première ouverture ;
+- `homesoon/img/icon-192.png` : logo affiché dans les e-mails déjà envoyés ;
+- `.well-known/assetlinks.json` : gardé tant que l'app Android 1.0 (ancienne adresse) existe. La copie utile est dans le dépôt du site.
 
-L'app (`/App-travaux-Maison/`) et le site (`/homesoon/`) restent publiés par leurs propres dépôts.
-`.nojekyll` est indispensable : sans lui, GitHub Pages ne publie pas le dossier `.well-known`.
-Ne pas ajouter de `404.html` ici : il s'appliquerait aussi aux pages introuvables des autres sites.
+Ces dossiers ne sont servis que si aucun dépôt EvriPro/homesoon ou EvriPro/App-travaux-Maison ne publie de site : ne pas recréer de dépôt à ces noms.
